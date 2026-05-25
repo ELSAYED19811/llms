@@ -1,0 +1,38 @@
+# Games Zone Pro
+
+Website: https://www.gameszonepro.com
+
+Description:
+Games Zone Pro is an Arabic gaming and technology news website covering PC gaming, console gaming, mobile gaming, updates, leaks, reviews, guides, and gaming industry news.
+
+Topics:
+- Gaming News
+- Game Reviews
+- Mobile Gaming
+- PC Gaming
+- Console Gaming
+- Tech News
+- Android
+- iPhone
+- Xbox
+- PlayStation
+
+Language:
+Arabic
+
+Region:
+Middle East & Global
+
+Social Links:
+https://www.facebook.com/share/18L9QU
+https://x.com/sayedAh37190777
+https://www.instagram.com/gugg992
+
+Sitemap:
+https://www.gameszonepro.com/sitemap.xml
+
+RSS Feed:
+https://www.gameszonepro.com/feeds/posts/default?alt=rss
+
+Robots:
+https://www.gameszonepro.com/robots.txt
